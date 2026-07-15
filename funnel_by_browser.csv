@@ -1,0 +1,16 @@
+browser,event_type,unique_sessions
+Chrome,product,340287
+Chrome,cart,215665
+Chrome,purchase,90799
+Firefox,product,136441
+Firefox,cart,86378
+Firefox,purchase,36196
+IE,product,33934
+IE,cart,21582
+IE,purchase,9076
+Other,product,34228
+Other,cart,21628
+Other,purchase,9144
+Safari,product,136618
+Safari,cart,86662
+Safari,purchase,36293

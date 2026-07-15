@@ -1,0 +1,16 @@
+traffic_source,event_type,unique_sessions
+Adwords,product,204870
+Adwords,cart,130154
+Adwords,purchase,54588
+Email,product,306268
+Email,cart,193946
+Email,purchase,81751
+Facebook,product,67818
+Facebook,cart,42949
+Facebook,purchase,18084
+Organic,product,33923
+Organic,cart,21520
+Organic,purchase,8975
+YouTube,product,68629
+YouTube,cart,43346
+YouTube,purchase,18110
